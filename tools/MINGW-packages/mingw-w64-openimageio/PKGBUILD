@@ -8,7 +8,7 @@ pkgname="${MINGW_PACKAGE_PREFIX}-natron_${_realname}"
 # The same optional formats as macOS and Linux: GIF, WebP, HTJ2K (OpenJPH), Ultra HDR JPEG
 # (libultrahdr), and no TBB.
 pkgver=3.2.3.0
-pkgrel=3
+pkgrel=4
 pkgdesc="A library for reading and writing images, including classes, utilities, and applications (mingw-w64)"
 arch=('any')
 mingw_arch=('ucrt64' 'clangarm64')
